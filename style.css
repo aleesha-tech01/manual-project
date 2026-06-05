@@ -1,0 +1,192 @@
+/* --- BASIC RESET --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif; /* Simple standard font */
+}
+
+body {
+    background-color: #ffffff;
+    color: #333333;
+}
+
+/* --- HEADER / NAVBAR --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+    color: #2b2d42;
+}
+
+.menu a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #666666;
+    font-size: 14px;
+}
+
+.buy-now-btn {
+    background-color: #3a86ff; /* Blue color from screenshot */
+    color: white;
+    text-decoration: none;
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+/* --- TOP HERO BANNER --- */
+/* --- PERFECT HERO BANNER FIX --- */
+.hero-section {
+    height: 480px; /* Banner ki height thodi badhai hai */
+    background-image: url('https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=80');
+    background-size: cover; /* Isse image poori screen par phel jayegi */
+    background-position: center 15%; /* Sabse zaroori: Isse photo thodi niche shift hogi taake face cut na ho */
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    padding-left: 5%;
+}
+.hero-content {
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 20px 40px;
+}
+
+.hero-content h1 {
+    font-size: 28px;
+    color: #111111;
+}
+
+/* --- SECTION TITLES --- */
+.section-title {
+    text-align: center;
+    color: #3a86ff;
+    font-size: 24px;
+    margin: 40px 0 20px 0;
+    font-weight: normal;
+}
+
+/* --- ABOUT SECTION --- */
+.about-section {
+    padding: 0 5%;
+}
+
+.about-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.about-card {
+    flex: 1;
+    min-width: 250px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.about-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.about-card h3 {
+    color: #3a86ff;
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.about-card p {
+    font-size: 13px;
+    color: #777777;
+    margin-bottom: 5px;
+}
+
+.learn-more {
+    font-size: 11px;
+    color: #999999;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+/* --- MIDDLE SALE BANNER --- */
+.sale-banner {
+    height: 300px;
+    background-image: linear-gradient(rgba(255,255,255,0.4), rgba(255,255,255,0.4)), url('https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?auto=format&fit=crop&w=1200&q=80');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: 40px 0;
+}
+
+.sale-content h2 {
+    color: #3a86ff;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.shop-btn {
+    background-color: #3a86ff;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* --- PRODUCTS GRID --- */
+.products-section {
+    padding: 0 5%;
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.product-card {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.product-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.product-card h4 {
+    font-size: 15px;
+    color: #333333;
+    margin-bottom: 5px;
+}
+
+.product-card .price {
+    font-size: 14px;
+    font-weight: bold;
+    color: #666666;
+}
+
+/* --- FOOTER --- */
+.footer {
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #eeeeee;
+    margin-top: 30px;
+    font-size: 13px;
+    color: #999999;
+}
